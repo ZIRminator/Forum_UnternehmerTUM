@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Forum UnternehmerTUM 2026 — Shotlist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=JetBrains+Mono:wght@400;600&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --bg-soft: #14141c;
+    --bg-card: #1a1a24;
+    --ink: #f4f4f0;
+    --ink-dim: #9a9aa8;
+    --ink-faint: #555562;
+    --accent: #d6ff3f;
+    --accent-warm: #ff5b1f;
+    --priority-a: #ff5b1f;
+    --priority-b: #d6ff3f;
+    --priority-c: #5ec8ff;
+    --line: #2a2a36;
+    --line-bright: #3a3a48;
+  }
+
+  @media print {
+    :root {
+      --bg: #ffffff;
+      --bg-soft: #ffffff;
+      --bg-card: #ffffff;
+      --ink: #000000;
+      --ink-dim: #444444;
+      --ink-faint: #888888;
+      --line: #cccccc;
+      --line-bright: #999999;
+      --accent: #000000;
+    }
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    font-family: 'Inter Tight', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    padding-bottom: 4rem;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.25rem;
+  }
+
+  /* HEADER */
+  header {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+  }
+
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    margin-bottom: 0.5rem;
+  }
+
+  h1 {
+    font-family: 'Fraunces', serif;
+    font-weight: 800;
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.4rem;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 400;
+  }
+
+  .subtitle {
+    color: var(--ink-dim);
+    font-size: 0.95rem;
+    margin-top: 0.6rem;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+
+  .meta {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--ink-dim);
+  }
+
+  .meta strong {
+    display: block;
+    color: var(--ink);
+    font-size: 0.9rem;
+    font-family: 'Inter Tight', sans-serif;
+    font-weight: 600;
+    margin-top: 0.15rem;
+  }
+
+  .meta a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+
+  /* MOTTO BLOCK */
+  .motto {
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    padding: 1.25rem;
+    margin: 1.5rem 0;
+    position: relative;
+  }
+
+  @media print {
+    .motto { border: 1px solid #000; background: #f5f5f5; }
+  }
+
+  .motto::before {
+    content: '★';
+    position: absolute;
+    top: -0.5rem;
+    left: 1rem;
+    background: var(--bg);
+    color: var(--accent);
+    padding: 0 0.4rem;
+    font-size: 0.8rem;
+  }
+
+  .motto h2 {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+
+  @media print {
+    .motto h2 { color: #000; }
+  }
+
+  .motto p {
+    font-size: 0.9rem;
+    color: var(--ink-dim);
+  }
+
+  /* JUMP NAV */
+  .jump-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    backdrop-filter: blur(8px);
+    background: rgba(20, 20, 28, 0.92);
+  }
+
+  @media print {
+    .jump-nav { display: none; }
+  }
+
+  .jump-nav a {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--ink-dim);
+    text-decoration: none;
+    padding: 0.35rem 0.6rem;
+    border: 1px solid var(--line-bright);
+    border-radius: 2px;
+    transition: all 0.15s;
+  }
+
+  .jump-nav a:hover, .jump-nav a:active {
+    color: var(--bg);
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+
+  /* SECTION */
+  section { margin-top: 2.5rem; page-break-inside: avoid; }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--ink);
+  }
+
+  .section-head h2 {
+    font-family: 'Fraunces', serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .section-head .time-range {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    color: var(--ink-dim);
+    margin-left: auto;
+  }
+
+  /* SLOT CARD */
+  .slot {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--line-bright);
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+    page-break-inside: avoid;
+  }
+
+  @media print {
+    .slot {
+      background: #fff;
+      border: 1px solid #999;
+      border-left: 3px solid #000;
+      margin-bottom: 0.5rem;
+    }
+  }
+
+  .slot[data-prio="A"] { border-left-color: var(--priority-a); }
+  .slot[data-prio="B"] { border-left-color: var(--priority-b); }
+  .slot[data-prio="C"] { border-left-color: var(--priority-c); }
+
+  .slot-header {
+    padding: 0.85rem 1rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 0.85rem;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.15s;
+  }
+
+  .slot-header:hover {
+    background: var(--bg-soft);
+  }
+
+  @media print {
+    .slot-header { cursor: default; padding: 0.6rem 0.8rem; }
+  }
+
+  .slot-time {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--accent);
+    min-width: 4.5rem;
+  }
+
+  @media print {
+    .slot-time { color: #000; }
+  }
+
+  .slot-title {
+    font-size: 0.98rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .slot-prio {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    padding: 0.2rem 0.45rem;
+    border-radius: 2px;
+    font-weight: 600;
+  }
+
+  .slot[data-prio="A"] .slot-prio { background: var(--priority-a); color: #000; }
+  .slot[data-prio="B"] .slot-prio { background: var(--priority-b); color: #000; }
+  .slot[data-prio="C"] .slot-prio { background: var(--priority-c); color: #000; }
+
+  .toggle-icon {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--ink-faint);
+    transition: transform 0.2s;
+    font-size: 0.9rem;
+  }
+
+  @media print {
+    .toggle-icon { display: none; }
+  }
+
+  .slot.open .toggle-icon { transform: rotate(45deg); color: var(--accent); }
+
+  .slot-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .slot.open .slot-body { max-height: 2000px; }
+
+  @media print {
+    .slot-body { max-height: none !important; }
+  }
+
+  .slot-body-inner {
+    padding: 0 1rem 1rem 1rem;
+    border-top: 1px solid var(--line);
+    padding-top: 0.85rem;
+  }
+
+  .slot-row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 0.75rem;
+    padding: 0.4rem 0;
+    font-size: 0.88rem;
+  }
+
+  .slot-row dt {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--ink-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding-top: 0.15rem;
+  }
+
+  .slot-row dd { color: var(--ink); }
+
+  .slot-row dd strong {
+    background: var(--accent);
+    color: var(--bg);
+    padding: 0.05rem 0.3rem;
+    font-weight: 600;
+    border-radius: 2px;
+  }
+
+  @media print {
+    .slot-row dd strong { background: #000; color: #fff; }
+  }
+
+  .slot-row dd ul {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  .slot-row dd li {
+    padding-left: 1rem;
+    position: relative;
+    margin-bottom: 0.25rem;
+  }
+
+  .slot-row dd li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent-warm);
+  }
+
+  @media print {
+    .slot-row dd li::before { color: #000; }
+  }
+
+  .slot-row dd li.critical {
+    font-weight: 600;
+  }
+
+  .slot-row dd li.critical::before {
+    content: '!';
+    background: var(--accent-warm);
+    color: var(--bg);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 14px;
+    font-size: 0.65rem;
+    font-weight: 700;
+  }
+
+  @media print {
+    .slot-row dd li.critical::before { background: #000; color: #fff; }
+  }
+
+  /* CONTACT BLOCK */
+  .contacts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .contact-card {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    padding: 1rem;
+    text-decoration: none;
+    color: var(--ink);
+    transition: all 0.15s;
+    display: block;
+  }
+
+  .contact-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+
+  .contact-card .role {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--ink-dim);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.3rem;
+  }
+
+  .contact-card .name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+  }
+
+  .contact-card .number {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.95rem;
+    color: var(--accent);
+  }
+
+  @media print {
+    .contact-card { background: #f5f5f5; }
+    .contact-card .number { color: #000; font-weight: 600; }
+  }
+
+  /* MOTIVE LIST */
+  .motive-list {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    padding: 1.25rem;
+  }
+
+  @media print {
+    .motive-list { background: #f9f9f9; }
+  }
+
+  .motive-list h3 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    margin-bottom: 0.8rem;
+  }
+
+  @media print {
+    .motive-list h3 { color: #000; }
+  }
+
+  .motive-list ul {
+    list-style: none;
+  }
+
+  .motive-list li {
+    padding: 0.4rem 0 0.4rem 1.6rem;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+    font-size: 0.9rem;
+  }
+
+  .motive-list li:last-child { border-bottom: none; }
+
+  .motive-list li::before {
+    content: '■';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 0.7rem;
+    top: 0.6rem;
+  }
+
+  @media print {
+    .motive-list li::before { color: #000; }
+  }
+
+  /* DELIVERY TIMELINE */
+  .delivery-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0 1.25rem;
+    background: var(--bg-card);
+    border: 1px solid var(--accent-warm);
+    padding: 1.25rem;
+  }
+
+  @media print {
+    .delivery-grid { background: #fff; border: 2px solid #000; }
+  }
+
+  .delivery-grid .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent-warm);
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--line);
+    white-space: nowrap;
+  }
+
+  @media print {
+    .delivery-grid .label { color: #000; }
+  }
+
+  .delivery-grid .text {
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 0.9rem;
+  }
+
+  .delivery-grid > *:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+
+  /* TONALITY */
+  .tone-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  @media (max-width: 600px) {
+    .tone-grid { grid-template-columns: 1fr; }
+  }
+
+  .tone-card {
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    padding: 1rem;
+  }
+
+  @media print {
+    .tone-card { background: #f9f9f9; }
+  }
+
+  .tone-card h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 800;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .tone-card h3 .duration {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.7rem;
+    color: var(--accent);
+    margin-left: 0.5rem;
+    font-weight: 400;
+  }
+
+  @media print {
+    .tone-card h3 .duration { color: #000; }
+  }
+
+  .tone-card ul {
+    list-style: none;
+    font-size: 0.85rem;
+  }
+
+  .tone-card li {
+    padding: 0.2rem 0 0.2rem 1rem;
+    position: relative;
+    color: var(--ink-dim);
+  }
+
+  @media print {
+    .tone-card li { color: #333; }
+  }
+
+  .tone-card li::before {
+    content: '·';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  @media print {
+    .tone-card li::before { color: #000; }
+  }
+
+  /* CONTROLS */
+  .controls {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1rem 0 0 0;
+    flex-wrap: wrap;
+  }
+
+  @media print {
+    .controls { display: none; }
+  }
+
+  .btn {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.75rem;
+    padding: 0.5rem 0.85rem;
+    border: 1px solid var(--line-bright);
+    background: var(--bg-soft);
+    color: var(--ink);
+    cursor: pointer;
+    border-radius: 2px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    transition: all 0.15s;
+  }
+
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* FOOTER */
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--ink-faint);
+    text-align: center;
+  }
+
+  @media print {
+    @page { margin: 1.5cm; }
+    body { padding: 0; font-size: 10pt; }
+    .container { max-width: none; padding: 0; }
+    section { page-break-inside: avoid; margin-top: 1.5rem; }
+    .slot { page-break-inside: avoid; }
+    .slot.open .toggle-icon { display: none; }
+    h1 { font-size: 22pt; }
+    .jump-nav, .controls { display: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="eyebrow">21.05.2026 · Munich Urban Colab · Drehtag</div>
+    <h1>Forum<br>UnternehmerTUM <em>'26</em></h1>
+    <div class="subtitle">Dein Drehplan — wo, wann, was darf nicht fehlen.</div>
+
+    <div class="meta-grid">
+      <div class="meta">
+        Location
+        <strong><a href="https://maps.google.com/?q=Freddy-Mercury-Str.+5+M%C3%BCnchen" target="_blank">Freddy-Mercury-Str. 5</a></strong>
+      </div>
+      <div class="meta">
+        Motto
+        <strong>Shaping our Future</strong>
+      </div>
+      <div class="meta">
+        Programm
+        <strong><a href="https://app.forum.unternehmertum.de/programlist" target="_blank">programlist ↗</a></strong>
+      </div>
+      <div class="meta">
+        Gäste
+        <strong>~600 pax · Invite-only</strong>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="btn" onclick="openAll()">Alle aufklappen</button>
+      <button class="btn" onclick="closeAll()">Alle zuklappen</button>
+      <button class="btn" onclick="window.print()">Drucken / PDF</button>
+    </div>
+  </header>
+
+  <div class="motto">
+    <h2>"Es ist Zeit zu handeln."</h2>
+    <p>Recap dynamisch & mit Drive. Vielfalt, volles Haus, Networking. Auf Gleichgewicht Frauen-Männer achten. Branding der Partner mit-erzählen: Coffee Mobil = SAP, Pausen-Jingle = Radio Gong, Networking Area = UVC Partners, Akkumat = BCG.</p>
+  </div>
+
+  <!-- JUMP NAV -->
+  <nav class="jump-nav">
+    <a href="#kontakte">Kontakte</a>
+    <a href="#side">11:30 Side</a>
+    <a href="#vip">14:00 VIP</a>
+    <a href="#opening">14:30 Opening</a>
+    <a href="#panels">16:30 Panels</a>
+    <a href="#delivery">17:00 Lieferung</a>
+    <a href="#closing">18:30 Closing</a>
+    <a href="#motive">Motive</a>
+    <a href="#tone">Tonalität</a>
+  </nav>
+
+  <!-- KONTAKTE OBEN -->
+  <section id="kontakte">
+    <div class="section-head">
+      <h2>Kontakte vor Ort</h2>
+      <span class="time-range">→ jederzeit</span>
+    </div>
+    <div class="contacts">
+      <a class="contact-card" href="tel:+4917699803745">
+        <div class="role">Ansprechpartnerin 1</div>
+        <div class="name">Bettina</div>
+        <div class="number">0176 / 998 037 45</div>
+      </a>
+      <a class="contact-card" href="tel:+4917631644542">
+        <div class="role">Ansprechpartnerin 2</div>
+        <div class="name">Franzi</div>
+        <div class="number">0176 / 316 445 42</div>
+      </a>
+      <a class="contact-card" href="https://app.forum.unternehmertum.de/programlist" target="_blank">
+        <div class="role">Live-Programm</div>
+        <div class="name">Programmliste</div>
+        <div class="number">app.forum.…/programlist</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- BLOCK 1: SIDE EVENTS -->
+  <section id="side">
+    <div class="section-head">
+      <h2>Side Events & Aufwärmen</h2>
+      <span class="time-range">11:30 – 14:00</span>
+    </div>
+
+    <div class="slot" data-prio="B">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">11:30</div>
+        <div class="slot-title">Side Events · 1. OG Seminarräume + Projektraum EG + MakerSpace</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">B</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Wo</dt><dd>1. OG Seminarräume + EG Projektraum, MakerSpace (Partnertag)</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd><ul>
+            <li>Atmosphäre der parallelen Sessions einfangen</li>
+            <li>MakerSpace-Partnertag visuell festhalten — Brand-Touchpoints mitnehmen</li>
+            <li>Detailshots: Namensschilder, Setup, Begrüßung</li>
+          </ul></dd></div>
+          <div class="slot-row"><dt>Achtung</dt><dd><ul>
+            <li class="critical"><strong>KEINE Fotos vom Donor Lunch!</strong> — strikt</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">13:30</div>
+        <div class="slot-title">Start Registrierung — Entrance/Cloakroom</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Wo</dt><dd>Registration & Cloakroom (Eingangsbereich, rechts neben Studio Stage)</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd><ul>
+            <li>Check-in-Atmosphäre: Handschlag, Begrüßung, Lachen</li>
+            <li>Wegeleitsystem innen & außen mit Menschen, die sich orientieren</li>
+            <li>Networking Area ab jetzt im Auge behalten (außer während Opening & Closing)</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- BLOCK 2: VIP-EMPFANG -->
+  <section id="vip">
+    <div class="section-head">
+      <h2>VIP-Empfang & Politik</h2>
+      <span class="time-range">14:00 – 14:25</span>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">14:00</div>
+        <div class="slot-title">Ankunft Bundesministerin Dorothee Bär & Staatsminister Markus Blume</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Wo</dt><dd>Ankunft EG, dann werden beide ins <strong>1. OG zu Helmut Schönenberger & Susanne Klatten</strong> geführt</dd></div>
+          <div class="slot-row"><dt>Auch dabei</dt><dd>Francesco Sciortino (Proxima Fusion)</dd></div>
+          <div class="slot-row"><dt>Ziel-Shot</dt><dd><ul>
+            <li class="critical"><strong>Foto: Francesco Sciortino mit Bundesministerin Dorothee Bär</strong></li>
+            <li>Ankunfts-Bilder mit Helmut & Susanne</li>
+            <li>Politik hat absoluten Vorrang!</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="B">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">14:20</div>
+        <div class="slot-title">Side Event UVC: Gruppenfoto (wenn machbar)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">B</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Drehen</dt><dd>UVC Partners Gruppenfoto</dd></div>
+          <div class="slot-row"><dt>Achtung</dt><dd><ul>
+            <li class="critical">Nach Möglichkeit — <strong>Politik hat Vorrang!</strong> Wenn 14:00-Slot überzieht, UVC-Foto fällt aus</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- BLOCK 3: OPENING / SETTING THE STAGE -->
+  <section id="opening">
+    <div class="section-head">
+      <h2>Setting the Stage</h2>
+      <span class="time-range">14:30 – 16:00 · Arena Stage</span>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">14:30</div>
+        <div class="slot-title">Begrüßung Helmut Schönenberger (5 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Drehen</dt><dd>Bühne + Publikum-Reaktion, volle Reihen, hochkarätiges Publikum</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">14:36</div>
+        <div class="slot-title">Talk Helmut Schönenberger × Julia Jäkel (20 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Drehen</dt><dd>Überleitung zum Motto "Shaping our Future" — Mimik, Gestik, Zwischenshots</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">14:59</div>
+        <div class="slot-title">Redebeitrag Bundesministerin Dorothee Bär (10 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Alternativ</dt><dd>Vertretung ggf. durch Astronaut Thomas Reiter</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd>Rednerin frontal, Schnittbilder Publikum, Reaktionen wichtiger Gäste</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">15:11</div>
+        <div class="slot-title">Grußwort & Laudation Staatsminister Markus Blume (5 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Drehen</dt><dd>Laudatio — leitet direkt in Pro Meritis-Verleihung über. Bereit für nächsten Slot positionieren!</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">15:16</div>
+        <div class="slot-title">⭐ Pro Meritis-Verleihung an Susanne Klatten</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Wer</dt><dd>Verleihung durch Markus Blume an Susanne Klatten</dd></div>
+          <div class="slot-row"><dt>Ziel-Motive</dt><dd><ul>
+            <li class="critical"><strong>Motiv 1:</strong> Susanne Klatten mit Markus Blume</li>
+            <li class="critical"><strong>Motiv 2:</strong> Susanne Klatten alleine</li>
+            <li class="critical"><strong>Motiv 3:</strong> Susanne Klatten, Markus Blume, Dorothee Bär</li>
+          </ul></dd></div>
+          <div class="slot-row"><dt>Achtung</dt><dd>Highlight-Video braucht Freigabe von Susanne Klatten (via Bettina/Lorenz Wagner)</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="B">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">15:21</div>
+        <div class="slot-title">Dankesworte Susanne Klatten (3 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">B</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Drehen</dt><dd>Klatten am Pult, Reaktion Publikum, Politik im Bild</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">15:24</div>
+        <div class="slot-title">Foto-Termin (inkl. Dorothee Bär)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Wer</dt><dd>Koordination & Überleitung: Jennifer Kaiser-Steiner</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd>Offizielles Foto — schnelle Positionierung, klare Hauptmotive</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">15:28</div>
+        <div class="slot-title">Panel "Europe's Strategic Growth Agenda: The Case for Space" (20 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Moderation</dt><dd>Inga vom Holtz</dd></div>
+          <div class="slot-row"><dt>Speaker</dt><dd>Christine Klein (ESA), Hans Koenigsmann (Ex-SpaceX), Walther Pelzer (DLR), Sven Przywarra (LiveEO)</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd><ul>
+            <li>Jeden Panelisten min. 1x in scharfem Close-up</li>
+            <li>Publikums-Reaktionen, volle Reihen</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">15:48</div>
+        <div class="slot-title">Impuls "The Case for Fusion in Europe and Munich" (10 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Speaker</dt><dd>Francesco Sciortino (Proxima Fusion), Benjamin Erhart (UVC)</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd>Moderiertes Format — beide im Bild, Publikum</dd></div>
+        </dl>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- BLOCK 4: PANELS / SESSIONS -->
+  <section id="panels">
+    <div class="section-head">
+      <h2>Sessions · 3 Bühnen × 2 Slots</h2>
+      <span class="time-range">16:30 – 18:10</span>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">16:30</div>
+        <div class="slot-title">⭐ 3 parallele Sessions — Slot 1 (40 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Bühnen</dt><dd><ul>
+            <li><strong>Stage 1 (Arena):</strong> "From Germany to New Orbits"</li>
+            <li><strong>Stage 2 (Foyer):</strong> "Shaping Europe's AI Way: Insights from AI Leaders"</li>
+            <li><strong>Stage 3 (Studio):</strong> "From geopolitical risk to competitive edge: Leading through…"</li>
+          </ul></dd></div>
+          <div class="slot-row"><dt>Plan</dt><dd><ul>
+            <li class="critical"><strong>Jede der 3 Bühnen einmal besuchen — Impressionen, sodass jeder Panelist einmal fotografiert ist!</strong></li>
+            <li>Rotation: ca. 13 min pro Stage einplanen</li>
+            <li>Bühne + Publikum-Reaktion</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="B">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">17:10</div>
+        <div class="slot-title">Pause (20 min) — Networking im MakerSpace</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">B</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Drehen</dt><dd><ul>
+            <li>Networking-Area: Gäste in intensiven 1:1-Gesprächen</li>
+            <li>Coffee Mobil (SAP-Branding), Akkumat (BCG-Branding)</li>
+            <li>Pausen-Jingle = Radio Gong (akustisch beachten)</li>
+            <li>Handschlag, Lachen, konzentrierte Gesichter, Smalltalk</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">17:30</div>
+        <div class="slot-title">⭐ 3 parallele Sessions — Slot 2 (40 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Bühnen</dt><dd><ul>
+            <li><strong>Stage 1 (Arena):</strong> "From Lab to Venture: Closing Europe's Deep Tech Venture…"</li>
+            <li><strong>Stage 2 (Foyer):</strong> "Modernizing Public Administration with Agentic AI Startups"</li>
+            <li><strong>Stage 3 (Studio):</strong> "Succession Between Change and Continuity"</li>
+          </ul></dd></div>
+          <div class="slot-row"><dt>Plan</dt><dd><ul>
+            <li class="critical"><strong>Wieder alle 3 Bühnen, alle Panelisten einmal im Kasten</strong></li>
+            <li>Achtung: <strong>parallel Sichtung Opening Material 16:50/55 Uhr</strong> mit Bettina/Franzi! Während laufender Slot 1!</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="B">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">18:10</div>
+        <div class="slot-title">Pause (20 min) — letzte Networking-Shots</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">B</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Drehen</dt><dd>Atmosphäre vor dem Closing — Gäste sammeln sich</dd></div>
+        </dl>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- DELIVERY BLOCK -->
+  <section id="delivery">
+    <div class="section-head">
+      <h2>Highlight-Video · Lieferkette</h2>
+      <span class="time-range">→ 18:00 finale Übergabe</span>
+    </div>
+
+    <div class="delivery-grid">
+      <div class="label">MI vorab / DO bis 14:15</div>
+      <div class="text">Auswahl Musik (mit Bettina/Franzi abstimmen)</div>
+
+      <div class="label">16:50 – 16:55</div>
+      <div class="text">Sichtung Opening Material mit Bettina/Franzi (läuft parallel zu Session-Slot 1 — Aufgabe delegieren oder kurz raus!)</div>
+
+      <div class="label">17:55</div>
+      <div class="text">Finale Abnahme Film</div>
+
+      <div class="label">18:00</div>
+      <div class="text"><strong>Finale Filmübergabe an Technik auf der Brücke — via Datenträger</strong></div>
+
+      <div class="label">Freigabe</div>
+      <div class="text">Highlight-Video braucht Freigabe von Susanne Klatten (Bettina / Lorenz Wagner)</div>
+    </div>
+  </section>
+
+  <!-- CLOSING -->
+  <section id="closing">
+    <div class="section-head">
+      <h2>Closing & Networking</h2>
+      <span class="time-range">18:30 – 18:45+</span>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">18:30</div>
+        <div class="slot-title">Live-Schalte German Startup Awards (5 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Moderation</dt><dd>Inga vom Holtz</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd>Live-Schalte auf der Bühne, Reaktionen</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">18:35</div>
+        <div class="slot-title">Kurzinterview Inga vom Holtz × Francesco Sciortino (GSA-Gewinner 2025) (5 min)</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Moderation</dt><dd>Stefan Drüssler</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd>Bühne mit beiden, Publikumsreaktion</dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">18:41</div>
+        <div class="slot-title">Abmoderation + 🎬 HIGHLIGHT-FILM läuft</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Wer</dt><dd>Jennifer Kaiser-Steiner moderiert ab</dd></div>
+          <div class="slot-row"><dt>Drehen</dt><dd><ul>
+            <li class="critical"><strong>Publikumsreaktion beim Highlight-Film unbedingt filmen!</strong></li>
+            <li>Saal-Atmosphäre während des Films</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+
+    <div class="slot" data-prio="A">
+      <div class="slot-header" onclick="toggleSlot(this)">
+        <div class="slot-time">18:45</div>
+        <div class="slot-title">⭐ Networking startet — Gruppenbild wenn möglich</div>
+        <div style="display:flex; gap:0.5rem; align-items:center">
+          <span class="slot-prio">A</span>
+          <span class="toggle-icon">+</span>
+        </div>
+      </div>
+      <div class="slot-body"><div class="slot-body-inner">
+        <dl>
+          <div class="slot-row"><dt>Ziel</dt><dd><ul>
+            <li class="critical">Wenn möglich: <strong>Gruppenbild Closing</strong></li>
+            <li>Networking — entspannte, ehrliche Momente</li>
+          </ul></dd></div>
+        </dl>
+      </div></div>
+    </div>
+  </section>
+
+  <!-- MOTIVE -->
+  <section id="motive">
+    <div class="section-head">
+      <h2>Pflicht-Motive · Durchgängig</h2>
+      <span class="time-range">→ Checkliste</span>
+    </div>
+    <div class="motive-list">
+      <h3>Diese Motive müssen am Ende des Tages im Kasten sein:</h3>
+      <ul>
+        <li><strong>Frauen-Männer-Gleichgewicht</strong> in allen Schnitten</li>
+        <li>Volle Reihen, hochkarätiges Publikum</li>
+        <li>Networking im MakerSpace: Gäste in intensiven 1:1-Gesprächen</li>
+        <li>Partner-Branding sichtbar: Coffee Mobil (SAP), Pausen-Jingle (Radio Gong), Networking Area (UVC Partners), Akkumat (BCG)</li>
+        <li>Community-Momente: Handschlag, Lachen, konzentrierte Gesichter, Smalltalk</li>
+        <li>Panels & Deep Dives: Bühne + Publikums-Reaktion</li>
+        <li>Check-in / Registrierung</li>
+        <li>Wegeleitsystem innen und außen mit Menschen, die sich orientieren</li>
+        <li><strong>Jeder der 6 Session-Panelisten min. 1x im Bild</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- TONALITÄT -->
+  <section id="tone">
+    <div class="section-head">
+      <h2>Tonalität · Schnitt-Briefing</h2>
+      <span class="time-range">→ Postproduktion</span>
+    </div>
+    <div class="tone-grid">
+      <div class="tone-card">
+        <h3>Recap Video <span class="duration">max. 1:00</span></h3>
+        <ul>
+          <li>Dynamisch & mit Drive</li>
+          <li>Musik zurückhaltender als beim Forum-Highlight</li>
+          <li>Networking, Vielfalt, volles Haus</li>
+          <li>Keine Voice — nur Typo & Musik</li>
+          <li>Viele kurze Schnitte, aber nicht zu unruhig</li>
+          <li>Referenz-Stil: youtube.com/watch?v=CXEbHP5tVG0</li>
+        </ul>
+      </div>
+      <div class="tone-card">
+        <h3>Highlight Video <span class="duration">max. 2:20</span></h3>
+        <ul>
+          <li>Recap-Material anreichern</li>
+          <li>Statements oder Schlagwörter einbauen</li>
+          <li>Ziel: "Wumms" für Forum 2026</li>
+          <li>Vielfalt der UnternehmerTUM-Themen zeigen</li>
+          <li>Impact des ganzen Ökosystems untermauern</li>
+          <li>Freigabe Susanne Klatten via Bettina/Lorenz Wagner</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Shotlist · Forum UnternehmerTUM 2026 · 21.05.2026 · Munich Urban Colab
+  </footer>
+
+</div>
+
+<script>
+  function toggleSlot(el) {
+    const slot = el.parentElement;
+    slot.classList.toggle('open');
+  }
+  function openAll() {
+    document.querySelectorAll('.slot').forEach(s => s.classList.add('open'));
+  }
+  function closeAll() {
+    document.querySelectorAll('.slot').forEach(s => s.classList.remove('open'));
+  }
+
+  // Smooth scroll for jump nav, offset for sticky nav
+  document.querySelectorAll('.jump-nav a').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        const y = target.getBoundingClientRect().top + window.pageYOffset - 80;
+        window.scrollTo({top: y, behavior: 'smooth'});
+      }
+    });
+  });
+</script>
+</body>
+</html>
